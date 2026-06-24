@@ -1,0 +1,23 @@
+{
+  "count": 3,
+  "results": [
+    {
+      "ticker": "AAPL",
+      "predicted_next_return": 0.0055554380179804715,
+      "recommendation": "HOLD",
+      "model_path": "C:\\Users\\arindaroy\\AppData\\Local\\Microsoft\\Windows\\INetCache\\Content.Outlook\\XZD9646E\\workspace\\models\\AAPL_rf.joblib"
+    },
+    {
+      "ticker": "MSFT",
+      "predicted_next_return": -0.005023206199797277,
+      "recommendation": "HOLD",
+      "model_path": "C:\\Users\\arindaroy\\AppData\\Local\\Microsoft\\Windows\\INetCache\\Content.Outlook\\XZD9646E\\workspace\\models\\MSFT_rf.joblib"
+    },
+    {
+      "ticker": "GOOG",
+      "predicted_next_return": 0.00817492113486128,
+      "recommendation": "HOLD",
+      "model_path": "C:\\Users\\arindaroy\\AppData\\Local\\Microsoft\\Windows\\INetCache\\Content.Outlook\\XZD9646E\\workspace\\models\\GOOG_rf.joblib"
+    }
+  ]
+}

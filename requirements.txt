@@ -1,0 +1,12 @@
+pandas
+pyarrow
+duckdb
+plotly
+streamlit
+yfinance
+scikit-learn
+joblib
+langchain
+langgraph
+openai
+numpy
